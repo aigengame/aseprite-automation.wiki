@@ -1,1 +1,5 @@
-Welcome to the aseprite-automation wiki!
+# aseprite-automation Wiki
+
+## Engineering case studies
+
+- [Case Study: A Local Windows Fixture Need Became a Cross-Platform Abstraction (PR 242)](Case-Study-A-Local-Windows-Fixture-Need-Became-a-Cross-Platform-Abstraction-(PR-242))
