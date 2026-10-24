@@ -4,8 +4,6 @@
 
 This page records the cases behind the SPA
 [test standards](https://github.com/aigengame/aseprite-automation/blob/main/docs/test-standards.md).
-Until milestone 11 reaches `main`, the standards are in
-[#311](https://github.com/aigengame/aseprite-automation/pull/311).
 The standards state six principles in general terms. This page keeps the evidence: which
 tests had each defect, how the defect was found, and what changed. It reviews milestone
 11 ("test architecture"): the records
