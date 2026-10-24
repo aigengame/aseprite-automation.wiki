@@ -6,7 +6,7 @@ This page records the cases behind the SPA
 [test standards](https://github.com/aigengame/aseprite-automation/blob/main/docs/test-standards.md).
 Until milestone 11 reaches `main`, the standards are in
 [#311](https://github.com/aigengame/aseprite-automation/pull/311).
-The standards state each rule in general terms. This page keeps the evidence: which
+The standards state six principles in general terms. This page keeps the evidence: which
 tests had each defect, how the defect was found, and what changed. It reviews milestone
 11 ("test architecture"): the records
 [#279](https://github.com/aigengame/aseprite-automation/issues/279),
@@ -95,7 +95,7 @@ The run has three limits that the reviews found:
   deadline.
 
 The first stand-in recognized a Kernel call by a `response=` script parameter. That
-argument also appears in some fixture calls. The procedure in the standards uses
+argument also appears in some fixture calls. The procedure in `docs/testing.md` uses
 `request=`. The probe passes it too, so the stand-in checks for the probe first. On
 2026-10-23 at `ae2f745`, this review ran that stand-in on a selection of cases. It failed
 the Kernel call of a Plan e2e case. It passed the 8 native tool-state cases and the
@@ -147,6 +147,17 @@ findings on PRs that already passed their own checks: the reviewer ran a control
 the author did not run, such as a removed row, a removed fault or a false exemption.
 
 ## 3. Defects and cases
+
+Each defect below is a case of one or more principles of the standards:
+
+| Principle | Sections |
+| --- | --- |
+| 1. The test can disprove its claim | 3.2, 3.3, 3.4, 3.5, 3.6 |
+| 2. The evidence is independent and sufficient | 3.1, 3.5, 3.7 |
+| 3. The test runs in the appropriate tier | 3.5, 3.12 |
+| 4. Each claim has a clear owner | 3.8, 3.9, 3.10 |
+| 5. The test reuses the existing helpers by their contracts | 3.11 |
+| 6. A refactor keeps the verification | 3.13, 3.14 |
 
 ### 3.1 The expected value came from the code under test
 
@@ -487,8 +498,8 @@ reporting them again without new evidence.
 5. **Make the deletion as careful as the addition.** Four PRs lost an assertion when they
    replaced or deleted a test, and each loss was found by an assertion-by-assertion
    comparison or a reviewer's control.
-6. **Keep the cases out of the standard.** The standard states the rule; this page keeps
-   the evidence. A test name in the standard becomes false when the test moves.
+6. **Keep the cases out of the standard.** The standard states the principle; this page
+   keeps the evidence. A test name in the standard becomes false when the test moves.
 
 ## Case Sources and Review Scope
 
